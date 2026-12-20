@@ -1,0 +1,54 @@
+{
+  "collectionPoints": [
+    {
+      "pointId": "cp-1",
+      "name": "Community Hall North",
+      "address": "12 Oak St",
+      "blanketsAvailable": 10,
+      "jacketsAvailable": 6,
+      "version": 1
+    },
+    {
+      "pointId": "cp-2",
+      "name": "Indiranagar Youth Center",
+      "address": "100 Feet Rd, Block B",
+      "blanketsAvailable": 18,
+      "jacketsAvailable": 11,
+      "version": 1
+    },
+    {
+      "pointId": "cp-3",
+      "name": "St. Mary's Parish Hall",
+      "address": "24 Church Street",
+      "blanketsAvailable": 7,
+      "jacketsAvailable": 14,
+      "version": 1
+    }
+  ],
+  "shelters": [
+    {
+      "shelterId": "sh-1",
+      "name": "St. Jude Winter Shelter",
+      "address": "45 Pine Ave",
+      "blanketsNeeded": 12,
+      "jacketsNeeded": 4,
+      "updatedAt": "2026-12-18T00:00:00Z"
+    },
+    {
+      "shelterId": "sh-2",
+      "name": "Eastside Warmth Hub",
+      "address": "88 River Rd",
+      "blanketsNeeded": 15,
+      "jacketsNeeded": 8,
+      "updatedAt": "2026-12-18T00:00:00Z"
+    },
+    {
+      "shelterId": "sh-3",
+      "name": "Hope Night Shelter",
+      "address": "19 Station Road",
+      "blanketsNeeded": 9,
+      "jacketsNeeded": 10,
+      "updatedAt": "2026-12-20T00:00:00Z"
+    }
+  ]
+}
